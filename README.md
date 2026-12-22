@@ -14,17 +14,20 @@ I'm particularly interested in software architecture: how to structure a system,
 ## Tech stack
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
-  <img src="./assets/stack-dark.svg" alt="TypeScript, Node.js, Express, React, Next.js, Astro and PostgreSQL" width="272">
-</picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+    <img src="./assets/stack-dark.svg" alt="TypeScript, JavaScript, React, Next.js, Astro, Tailwind CSS, Node.js, Express; PostgreSQL, Prisma, Supabase, Zod, Vitest, Git, Docker, GitHub Actions" width="312">
+  </picture>
 </p>
 
 - **Languages:** TypeScript, JavaScript, SQL
 - **Frontend:** React, Next.js, Astro, Tailwind CSS
-- **Backend & data:** Node.js, Express, PostgreSQL, Prisma, Supabase
-- **Testing & delivery:** Vitest, Playwright, Git, Docker, GitHub Actions
+- **Backend:** Node.js, Express
+- **Data & persistence:** PostgreSQL, Prisma, Supabase
+- **API contracts & validation:** REST, OpenAPI, Zod
+- **Testing:** Vitest, Playwright
+- **Development & delivery:** Git, Docker, GitHub Actions (CI/CD)
 
 ## Selected repositories
 

@@ -1,87 +1,45 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/wordmark-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/wordmark-light.svg">
+    <img src="./assets/wordmark-dark.svg" alt="Daxho" width="264">
+  </picture><br>
+  <strong>Software Engineer · Full-stack specialization</strong>
+</p>
+
+I'm Daxho, a software engineer from Cuba and a Computer Engineering student. I work mainly with TypeScript and Node.js, building software from the initial problem to a deployed product.
+
+I'm particularly interested in software architecture: how to structure a system, how its components interact and which trade-offs make sense for the problem at hand. I enjoy working across the stack rather than focusing on a single layer.
+
+## Tech stack
+
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="Daxho — Software Engineer. Full-stack specialization." src="./assets/banner-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img src="./assets/stack-dark.svg" alt="TypeScript, Node.js, Express, React, Next.js, Astro and PostgreSQL" width="272">
 </picture>
+</p>
 
-## About me
+- **Languages:** TypeScript, JavaScript, SQL
+- **Frontend:** React, Next.js, Astro, Tailwind CSS
+- **Backend & data:** Node.js, Express, PostgreSQL, Prisma, Supabase
+- **Testing & delivery:** Vitest, Playwright, Git, Docker, GitHub Actions
 
-I'm Daxho, a software engineer from Cuba and a Computer Engineering student. I specialize in full-stack development, working mainly with TypeScript and the Node.js ecosystem.
+## Selected repositories
 
-What interests me most is building complete software products. I enjoy working through a problem from the initial requirements to a deployed solution, figuring out how the different parts of a system fit together and why particular technical decisions make sense.
+- **[Survey System](https://github.com/daxhoDev/survey-system)** — REST API built with Express and TypeScript. Layered architecture, JWT authentication, schema-based validation and OpenAPI documentation.
+- **[Keily Mar](https://github.com/daxhoDev/keilys-portfolio)** — Bilingual photography portfolio built with Astro and TypeScript, with an emphasis on accessibility and minimal client-side JavaScript.
+- **[Destinos Únicos](https://github.com/daxhoDev/destinos-unicos-landing-page)** — Commercial catalog with product management and a WhatsApp ordering workflow, built with React and Supabase.
 
-## What I do
+## Engineering interests
 
-| Area | Focus |
-| :--- | :--- |
-| Software architecture | System structure, design patterns and technical decisions. |
-| Frontend | User interfaces, accessibility and web performance. |
-| Backend | APIs, business logic and application architecture. |
-| Databases | Data modeling, relational databases and query optimization. |
-| Software delivery | Testing, version control and deployment. |
+- Software architecture, system design and design patterns.
+- API design, relational data modeling and query optimization.
+- Maintainability, testing and web performance.
 
-## Technology ecosystem
+I like seeing how technical decisions affect the product as a whole, from the data model and business logic to the interface and deployment.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg">
-  <img alt="TypeScript, JavaScript, React, Next.js, Astro, Tailwind CSS, Node.js, Express, PostgreSQL, Prisma, Git and Docker." src="./assets/tech-stack-dark.svg" width="100%">
-</picture>
+---
 
-I also work with SQL, Supabase, GitHub Actions, Vitest and Playwright.
-
-## From problem to product
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/engineering-approach-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/engineering-approach-light.svg">
-  <img alt="Understand → Design → Build → Deliver." src="./assets/engineering-approach-dark.svg" width="100%">
-</picture>
-
-**01 — Understand.** Identify the problem, its context and the actual requirements.
-
-**02 — Design.** Define the architecture, data model and interactions between the different parts of the system.
-
-**03 — Build.** Implement the solution and validate its behavior through testing.
-
-**04 — Deliver.** Deploy the software and iterate based on its behavior and feedback.
-
-## Selected work
-
-### [Survey System](https://github.com/daxhoDev/survey-system)
-
-A survey management API with layered architecture, JWT authentication, schema-driven validation and OpenAPI documentation.
-
-`TypeScript` · `Express` · `PostgreSQL` · `Prisma`
-
-### [Keily Mar](https://github.com/daxhoDev/keilys-portfolio)
-
-A bilingual photography portfolio built with a focus on accessibility, web performance and minimal client-side JavaScript.
-
-`Astro` · `TypeScript`
-
-### [Destinos Únicos](https://github.com/daxhoDev/destinos-unicos-landing-page)
-
-A commercial catalog with an authenticated product management panel and an ordering workflow integrated with WhatsApp.
-
-`React` · `Supabase` · `Tailwind CSS`
-
-## Beyond the code
-
-Topics I enjoy exploring:
-
-- Software architecture and design patterns.
-- System design and architectural trade-offs.
-- API design and database performance.
-- Software quality and maintainability.
-- The relationship between technical decisions and product requirements.
-
-## Connect
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/contact-light.svg">
-  <img alt="Let's talk." src="./assets/contact-dark.svg" width="100%">
-</picture>
-
-For technical discussions, exchanging ideas or collaboration: [developer.daxho@gmail.com](mailto:developer.daxho@gmail.com).
+For technical discussions or collaboration: [developer.daxho@gmail.com](mailto:developer.daxho@gmail.com).
